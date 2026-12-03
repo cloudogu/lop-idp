@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.3.4] - 2026-12-03
+### Security
+- [#20] Fix Go CVEs by updating components:
+  - ldap-mapper 1.6.2-12
+  - k8s-auth-registration-operator 1.1.4
+
+### Changed
+- [#20] Update makefiles to v11.2.0 and build with Go 1.27.3
+
 ## [v1.3.3] - 2026-10-28
 ### Changed
 - [#18] Update helm dependencies and images:
