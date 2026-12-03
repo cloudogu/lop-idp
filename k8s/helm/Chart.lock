@@ -10,9 +10,9 @@ dependencies:
   version: 8.0.2-8
 - name: ldap-mapper
   repository: oci://registry.cloudogu.com/k8s
-  version: 1.6.2-10
+  version: 1.6.2-12
 - name: k8s-auth-registration-operator
   repository: oci://registry.cloudogu.com/k8s
-  version: 1.1.3
-digest: sha256:411d326a3275c91d43cffc57346c7017b547ca4da0bf961c1706d58e32f76ffe
-generated: "2026-10-26T15:25:32.823038713+01:00"
+  version: 1.1.4
+digest: sha256:81bfdeb0d7bce61de9698120828b49559dfaacb781cea7122cdb96f6bf44e077
+generated: "2026-12-03T06:34:06.766382803+01:00"

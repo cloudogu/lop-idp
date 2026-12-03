@@ -6,13 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-
+### Security
+- [#20] Fix Go CVEs by updating components:
+  - ldap-mapper 1.6.2-12
+  - k8s-auth-registration-operator 1.1.4
 
 ### Changed
-- [#20] Update dependencies to fix CVEs
-  - k8s-auth-registration-operator 1.1.4
-  - ldap-mapper v1.6.2-11
-  - Build: Go 1.27.3, makefiles 11.2.0
+- [#20] Update makefiles to v11.2.0 and build with Go 1.27.3
 
 ## [v1.3.3] - 2026-10-28
 ### Changed
