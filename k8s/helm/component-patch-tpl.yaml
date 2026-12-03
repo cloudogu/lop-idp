@@ -7,8 +7,8 @@ values:
     chownInit: "docker.io/busybox:1.37"
     additionalMountsInit: "docker.io/cloudogu/dogu-additional-mounts-init:0.1.3"
     usermgt: "registry.cloudogu.com/official/usermgt:1.23.1-2"
-    ldapMapper: "registry.cloudogu.com/official/ldap-mapper:1.6.2-10"
-    authRegistrationOperator: "docker.io/cloudogu/k8s-auth-registration-operator:1.1.3"
+    ldapMapper: "registry.cloudogu.com/official/ldap-mapper:1.6.2-12"
+    authRegistrationOperator: "docker.io/cloudogu/k8s-auth-registration-operator:1.1.4"
 patches:
   values.yaml:
     ldap:
