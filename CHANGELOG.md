@@ -9,7 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - [#23] Update helm dependencies and images:
   - ldap 2.6.15-5
-  - usermgt 1.25.0-2 (⚠️ this update introduces a new dependency on k8s-ces-control)
+  - usermgt 1.25.0-2 
+    - ⚠️ this update introduces a new dependency on k8s-ces-control
+    - ⚠️ using PATs and technical accounts requires enabling PATs in CAS
   - cas 8.0.5-3
 
 ## [v1.3.4] - 2026-12-03
