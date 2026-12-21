@@ -20,7 +20,7 @@ ldap:
   image:
     registry: registry.cloudogu.com
     repository: official/ldap
-    tag: 2.6.15-2
+    tag: 2.6.15-5
   persistence:
     resize:
       hook:
@@ -44,7 +44,7 @@ cas:
       image:
         registry: registry.cloudogu.com
         repository: official/cas
-        tag: 8.0.2-8
+        tag: 8.0.5-3
   initContainers:
     volumeChown:
       image:
@@ -65,7 +65,7 @@ usermgt:
   image:
     registry: registry.cloudogu.com
     repository: official/usermgt
-    tag: 1.23.1-2
+    tag: 1.25.0-2
   additionalImages:
     # chownInitImage will be used to change file permissions on writeable volumes
     chownInitImage: busybox:1.37
