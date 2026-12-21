@@ -17,6 +17,7 @@ registryUrl = "registry.cloudogu.com"
 authRegistrationCrdChartVersion = "1.0.0"
 expositionCrdChartVersion = "1.0.0"
 warpMenuEntryCrdChartVersion = "1.0.0"
+k8sCesControlChartVersion = "1.13.0"
 
 goVersion = "1.27.3"
 helmTargetDir = "target/k8s"
@@ -89,6 +90,7 @@ ${indentedServerCertificate}
                                 k3d.helm("upgrade --install k8s-auth-registration-crd oci://${registryUrl}/${registryNamespace}/k8s-auth-registration-crd --version ${authRegistrationCrdChartVersion} --namespace default")
                                 k3d.helm("upgrade --install k8s-exposition-crd oci://${registryUrl}/${registryNamespace}/k8s-exposition-crd --version ${expositionCrdChartVersion} --namespace default")
                                 k3d.helm("upgrade --install k8s-warp-menu-entry-crd oci://${registryUrl}/${registryNamespace}/k8s-warp-menu-entry-crd --version ${warpMenuEntryCrdChartVersion} --namespace default")
+                                k3d.helm("upgrade --install k8s-ces-control oci://${registryUrl}/${registryNamespace}/k8s-ces-control --version ${k8sCesControlChartVersion} --namespace default")
                             } finally {
                                 k3d.helm("registry logout ${registryUrl}")
                             }
