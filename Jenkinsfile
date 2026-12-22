@@ -91,6 +91,8 @@ ${indentedServerCertificate}
                                 k3d.helm("upgrade --install k8s-exposition-crd oci://${registryUrl}/${registryNamespace}/k8s-exposition-crd --version ${expositionCrdChartVersion} --namespace default")
                                 k3d.helm("upgrade --install k8s-warp-menu-entry-crd oci://${registryUrl}/${registryNamespace}/k8s-warp-menu-entry-crd --version ${warpMenuEntryCrdChartVersion} --namespace default")
                                 k3d.helm("upgrade --install k8s-ces-control oci://${registryUrl}/${registryNamespace}/k8s-ces-control --version ${k8sCesControlChartVersion} --namespace default")
+                                k3d.kubectl("create secret generic k8s-loki-gateway-secret --from-literal=username=dummy --from-literal=password=dummy")
+                                k3d.kubectl("rollout status deployment/k8s-ces-control --timeout=300s")
                             } finally {
                                 k3d.helm("registry logout ${registryUrl}")
                             }
@@ -98,10 +100,7 @@ ${indentedServerCertificate}
                     }
 
                     stage('Deploy lop-idp') {
-                        k3d.helm("upgrade --install ${repositoryName} ${helmChartDir} --namespace default"
-                            + " --set usermgt.resources.requests.memory=512Mi"
-                            + " --set usermgt.resources.limits.memory=512Mi"
-                            + " --wait --timeout 10m")
+                        k3d.helm("upgrade --install ${repositoryName} ${helmChartDir} --namespace default --wait --timeout 10m")
                     }
 
                     stage('Test lop-idp') {
